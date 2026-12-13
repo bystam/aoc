@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="13200898-7fec-41de-a11e-7368a8a1fcad" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/KotlinJavaRuntime.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aoc26.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Base.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BaseGeometry2D.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/BaseGeometry3D.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Collections.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Day01.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DayX.kt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="5.394796609394435E-6" />
+      <entry key="MS500" value="0.08841019775780717" />
+      <entry key="S2" value="0.6151357113867093" />
+      <entry key="S5" value="1.3732353552681245" />
+      <entry key="S10" value="3.055466137117342" />
+      <entry key="S30" value="9.778132493352896" />
+      <entry key="S60" value="18.043926913052562" />
+      <entry key="M2" value="28.15609173954396" />
+      <entry key="M5" value="39.075356254939194" />
+      <entry key="M10" value="44.0747700034107" />
+      <entry key="M15" value="45.93796797020474" />
+      <entry key="M30" value="47.91059113206538" />
+      <entry key="H1" value="48.940216930439945" />
+      <entry key="H2" value="49.466276896456705" />
+      <entry key="H4" value="49.73217269801586" />
+      <entry key="D1" value="49.9552273117756" />
+      <entry key="W1" value="49.993600591537415" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.000000014393573" />
+      <entry key="MS500" value="1.0270167884783707" />
+      <entry key="S2" value="1.4054230532663454" />
+      <entry key="S5" value="1.6977535909542651" />
+      <entry key="S10" value="1.8911361020215804" />
+      <entry key="S30" value="3.4127310131576682" />
+      <entry key="S60" value="6.170155159999722" />
+      <entry key="M2" value="9.933440434856198" />
+      <entry key="M5" value="14.327051805095183" />
+      <entry key="M10" value="16.434159332674923" />
+      <entry key="M15" value="17.233267921314738" />
+      <entry key="M30" value="18.08711227149079" />
+      <entry key="H1" value="18.535892567208286" />
+      <entry key="H2" value="18.76599372264381" />
+      <entry key="H4" value="18.882504055202634" />
+      <entry key="D1" value="18.98034849732776" />
+      <entry key="W1" value="18.997190951229133" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="6.570454549407326E-6" />
+      <entry key="MS500" value="0.15102330651426196" />
+      <entry key="S2" value="1.3086220018422123" />
+      <entry key="S5" value="2.6280296114639743" />
+      <entry key="S10" value="4.640971131846186" />
+      <entry key="S30" value="12.938178682769573" />
+      <entry key="S60" value="23.952822665673544" />
+      <entry key="M2" value="37.868429020476924" />
+      <entry key="M5" value="53.273277471226855" />
+      <entry key="M10" value="60.434858076698546" />
+      <entry key="M15" value="63.11947583132332" />
+      <entry key="M30" value="65.97055905945872" />
+      <entry key="H1" value="67.46220640877489" />
+      <entry key="H2" value="68.22523441405934" />
+      <entry key="H4" value="68.61113723916174" />
+      <entry key="D1" value="68.93498289512225" />
+      <entry key="W1" value="68.9907067671457" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3NQkDLOhOqSc64iunTwpX9Alefy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Kotlin.Day01.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/fredrikbystam/repos/aoc/aoc26/src&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src" />
+    </key>
+    <key name="CopyKotlinDeclarationDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Day01" type="JetRunConfigurationType" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Day01" />
+      <module name="aoc26" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Kotlin.Day01" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="13200898-7fec-41de-a11e-7368a8a1fcad" name="Changes" comment="" />
+      <created>1797186558836</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797186558836</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
